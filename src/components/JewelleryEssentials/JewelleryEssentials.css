@@ -1,0 +1,22 @@
+.col-4 {
+  flex: 0 0 auto !important;
+  width: 42.333333% !important;
+}
+
+.image-card_first-image{
+  width:98% !important;
+}
+
+.image-card {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.custom-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 8px;
+}

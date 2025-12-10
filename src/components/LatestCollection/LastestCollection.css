@@ -1,0 +1,83 @@
+.latest-collection-container {
+  width: 100%;
+  /* padding: 2rem 1rem; */
+  overflow: hidden;
+}
+
+.latest-collection-heading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+.latest-collection-cards {
+  display: flex;
+  /* flex-wrap: wrap; */
+  /* justify-content: center; */
+  gap: 0.5rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+
+  /* Hide scrollbar */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.latest-collection-cards::-webkit-scrollbar {
+  display: none;
+}
+
+/* Card with max width 560px and responsive scaling */
+.latest-collection-card {
+  /* width: 100%; */
+  /* max-width: 560px; */
+  /* aspect-ratio: 560 / 361; */
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  /* display: flex; */
+  /* flex-direction: column; */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+/* Main image area with 560x285 ratio */
+.main-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 560 / 285;
+  object-fit: cover;
+  display: block;
+}
+
+/* Sub image container */
+.sub-images {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  box-sizing: border-box;
+  position: absolute;
+  bottom: -12%;
+  /* flex: 1; */
+}
+.sub-image {
+  width: 20% !important;
+}
+
+.sub-image img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+}
+
+/* Responsive handling */
+@media (max-width: 600px) {
+  .latest-collection-card {
+    max-width: 90%;
+  }
+}

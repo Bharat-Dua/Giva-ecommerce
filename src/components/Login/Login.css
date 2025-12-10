@@ -1,0 +1,212 @@
+/* -----------------------------
+   Theme / variables
+   ----------------------------- */
+:root {
+  --accent: rgb(233, 113, 139);
+  --accent-dark: #d95c76;
+  --accent-active: #c14c66;
+  --muted: #c4c4c4;
+  --text: #4a4a4a;
+  --bg-input: #fff;
+  --input-placeholder: #999;
+  --focus-ring: rgba(233, 113, 139, 0.15);
+  --max-width: 400px;
+}
+
+/* -----------------------------
+   Reusable button base (primary)
+   ----------------------------- */
+.btn--primary,
+.otp-btn,
+.login-btn {
+  color: #fff;
+  background: var(--accent);
+  font-size: 1em;
+  padding: 15px 20px;
+  width: 100%;
+  max-width: var(--max-width);
+  border-radius: 13px;
+  border: 0;
+  outline: 0;
+  cursor: pointer;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.otp-btn svg,
+.login-btn svg {
+  display: inline-block;
+}
+
+.otp-btn:hover,
+.login-btn:hover {
+  background: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+.otp-btn:active,
+.login-btn:active {
+  transform: translateY(0);
+  background: var(--accent-active);
+}
+
+.otp-btn:focus,
+.login-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(233, 113, 139, 0.4);
+}
+
+/* -----------------------------
+   WhatsApp button
+   ----------------------------- */
+.whatsapp-btn {
+  width: 100%;
+  max-width: 75%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--muted);
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 10px 0;
+  cursor: pointer;
+  gap: 9px;
+  background: #fff;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.whatsapp-btn svg path {
+  fill: var(--text);
+  stroke: none;
+}
+
+.whatsapp-btn p {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.whatsapp-btn:hover {
+  background-color: #f4f4f4;
+  border-color: #999;
+}
+
+/* -----------------------------
+   Input wrapper / inputs
+   ----------------------------- */
+.login-input-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: var(--max-width);
+  border: 1px solid var(--muted);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg-input);
+}
+
+/* Flag / dial code (kept for backwards compat) */
+.flag-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-right: 1px solid var(--muted);
+}
+
+.flag-svg {
+  display: block;
+  width: 24px;
+  height: 16px;
+}
+
+.dial-code {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Input base */
+.login-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 14px;
+  background: transparent;
+}
+
+.login-input::placeholder {
+  color: var(--input-placeholder);
+}
+
+/* -----------------------------
+   Password field + eye toggle
+   ----------------------------- */
+/* wrapper must be positioned so the eye can be absolute */
+.password-wrapper {
+  position: relative;
+  align-items: center;
+  display: flex; /* keep the same flow as login-input-wrapper */
+}
+
+/* ensure input has extra right padding to avoid overlap */
+.password-input {
+  padding-right: 44px; /* room for the eye button */
+  flex: 1;
+}
+
+/* eye toggle button */
+.eye-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  padding: 6px;
+  height: 32px;
+  width: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text);
+  border-radius: 6px;
+}
+
+.eye-toggle:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.eye-toggle:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+/* -----------------------------
+   Small layout tweaks and text links
+   ----------------------------- */
+.login-form .login-btn {
+  margin-top: 6px;
+}
+
+.trouble-login,
+.policy-link {
+  color: #000;
+}
+
+/* -----------------------------
+   Browser-specific (optional)
+   Hide Edge's built-in reveal button
+   ----------------------------- */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}

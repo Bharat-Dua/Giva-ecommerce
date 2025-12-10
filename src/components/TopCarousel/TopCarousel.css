@@ -1,0 +1,53 @@
+/* Slick dots container */
+.slick-dots {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  gap: 8px; /* controls space between dots */
+  bottom: 10px; /* optional: controls vertical placement */
+  list-style: none;
+  padding: 0;
+}
+
+/* Dot buttons */
+.slick-dots li {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start; /* align button to start so it grows right */
+}
+
+.slick-dots li button {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #ccc;
+  transition: all 0.3s ease;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  display: block;
+}
+
+/* Active dot grows to the right */
+.slick-dots li.slick-active button {
+  width: 60px;
+  background: #7d7d7d;
+  border-radius: 999px;
+}
+
+/* Hide default slick dot indicators */
+.slick-dots li button:before {
+  display: none;
+}
+
+.carousel-wrapper {
+  position: relative;
+  padding-bottom: 30px; /* adds space below the image */
+}
+
+/* Move dots to the bottom */
+.slick-dots {
+  position: absolute;
+  bottom: -24px;
+  width: 100%;
+}

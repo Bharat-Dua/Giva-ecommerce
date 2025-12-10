@@ -1,0 +1,12 @@
+.footer_relatedData-container {
+  padding: 3rem 5rem;
+}
+
+.footer_relatedData-container a {
+  font-size: 15px;
+  color: #000 !important;
+  text-decoration: none;
+}
+.footer_relatedData-container a:hover {
+  text-decoration: underline;
+}

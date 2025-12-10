@@ -1,0 +1,21 @@
+.shop-container {
+  height: 100vh; /* Full viewport height */
+  background-color: #f8f9fa; /* Optional: light gray bg */
+  padding: 20px;
+}
+
+.image-row {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.occasion-image {
+  max-width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+/* .occasion-image:hover {
+  transform: scale(1.05);
+} */

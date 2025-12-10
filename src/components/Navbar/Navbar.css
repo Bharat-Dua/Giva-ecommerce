@@ -1,0 +1,784 @@
+/* General styling */
+.pincode-location-image {
+  width: 14px;
+  height: 18px;
+}
+
+.pincode-deliver-title,
+.pincode-deliver-text {
+  font-size: 0.8rem;
+}
+
+.store-account-icons-container a img {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.store-account-icons-container a p {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.header-icons:hover {
+  transform: scale(1.07);
+}
+
+/* Navbar.css */
+
+/* Navbar styling */
+.navbar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Top-level nav items */
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  color: black;
+  text-decoration: none;
+}
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.nav-item.dropdown > .nav-link:hover {
+  /* color: rgb(233, 113, 139); */
+  text-decoration: underline;
+}
+
+/* Dropdown menu */
+/* .dropdown {
+  overflow: hidden;
+} */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  background-color: white;
+  border: 1px solid #ddd;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  padding: 0;
+}
+
+/* Show dropdown on hover */
+.nav-item:hover > .dropdown-menu {
+  display: block;
+}
+
+/* Remove the arrow on dropdown toggle */
+.dropend .dropdown-toggle::after,
+.dropdown-toggle::after {
+  display: none;
+}
+
+/* Dropdown item */
+.dropdown a.dropdown-toggle:hover {
+  /* color: rgb(233, 113, 139); */
+}
+.dropdown-item {
+  padding: 10px 16px;
+  color: #333;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+}
+
+/* Hover effect for dropdown items */
+.dropdown-item:hover {
+  background-color: #f8f8f8;
+  /* Optionally, you can uncomment this if you'd like to underline on hover */
+  text-decoration: underline;
+}
+
+/* Hover effect for dropdown label */
+a.dropdown-item:hover > .dropdown-label {
+  text-decoration: underline;
+}
+
+/* Submenu (nested dropdown) */
+.dropend {
+  position: relative;
+}
+
+/* Position submenu */
+.dropend .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: 1px;
+}
+
+/* Arrow styles */
+.nav-arrow {
+  display: inline-block;
+  margin-left: 6px;
+  transition: transform 0.3s ease;
+  vertical-align: middle;
+}
+.nav-arrow.open {
+  transform: rotate(180deg);
+}
+
+/* Rotate arrow on hover */
+.nav-item:hover .nav-arrow {
+  /* transform: rotate(90deg); */
+  transform: rotate(-180deg);
+}
+
+/* Optional: better spacing for icons in navbar */
+.store-account-icons-container img {
+  width: 24px;
+  height: 24px;
+}
+
+.nav-item.dropdown:hover > ul.dropdown-menu {
+  display: block;
+}
+
+/* Mega menu container: two columns */
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 560px; /* adjust to taste */
+  display: flex;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  z-index: 999;
+  padding: 0;
+}
+
+/* left column */
+.mega-left {
+  width: 220px;
+  border-right: 1px solid #f0f0f0;
+  background: #fff;
+}
+.mega-left-list {
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+}
+.mega-left-item .dropdown-item {
+  padding: 10px 16px;
+  display: block;
+  color: #333;
+}
+.mega-left-item.active .dropdown-item,
+.mega-left-item .dropdown-item:hover {
+  background: #fff0f3;
+  color: #e9718b;
+}
+
+/* right column */
+.mega-right {
+  flex: 1;
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.mega-group {
+  width: 45%;
+  margin-bottom: 10px;
+} /* two columns of groups in right panel */
+.mega-group-heading {
+  display: inline-block;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 6px;
+  text-decoration: none;
+}
+.mega-group-items {
+  list-style: none;
+  margin: 6px 0 12px;
+  padding: 0;
+}
+.mega-group-items li {
+  margin: 6px 0;
+}
+.mega-group-items .dropdown-item {
+  padding: 0;
+  color: #555;
+}
+.mega-group-items .dropdown-item:hover {
+  color: #e9718b;
+  text-decoration: underline;
+}
+
+/* responsive: stack for small screens */
+@media (max-width: 800px) {
+  .mega-menu {
+    position: static;
+    flex-direction: column;
+    min-width: 100%;
+  }
+  .mega-left {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+  .mega-right {
+    padding: 12px;
+  }
+  .mega-group {
+    width: 100%;
+  }
+}
+
+/* icon next to items that have dropdowns */
+.dropdown-icon {
+  display: inline-block;
+  margin-left: 6px;
+  vertical-align: middle;
+  opacity: 0.85;
+}
+
+/* ensure plain nav links (no-children) have no caret */
+.nav-item > .nav-link .dropdown-icon {
+  /* only present for items with children */
+}
+
+/* dropdown panel (existing rules should handle visibility) */
+.nav-item.dropdown:hover > .dropdown-menu {
+  display: block; /* show dropdown on hover */
+}
+
+/* nested submenu inside the same dropdown panel */
+.submenu {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 12px;
+}
+
+/* reveal submenus when hovering the parent li inside dropdown */
+.has-children:hover > .submenu {
+  display: block;
+}
+
+/* small caret indicator for has-children inside dropdown panel */
+.has-children > .dropdown-item::after {
+  content: "▾";
+  float: right;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+/* only show caret for items with children (TopNavDropDown renders caret only for those) */
+.dropdown-icon {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* dropdown panel visibility is now controlled by inline style,
+   but keep hover fallback for UX if you want */
+.nav-item.dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+/* nested submenus remain CSS-controlled */
+.submenu {
+  display: none;
+  padding-left: 12px;
+  margin: 0;
+  list-style: none;
+}
+.has-children:hover > .submenu {
+  display: block;
+}
+
+/* optional: rotate/transition caret if you used a single svg and rotated it
+.dropdown-icon svg { transition: transform .18s ease; }
+.nav-item.dropdown[aria-expanded="true"] .dropdown-icon svg { transform: rotate(180deg); }
+*/
+
+/* === Parent items (those with nested lists) get top-level accent color === */
+.has-children > .dropdown-item {
+  color: #e9718b; /* same accent color as top-level hover color */
+  font-weight: 500; /* optional: make them slightly bolder if desired */
+}
+
+/* Keep hover highlight consistent */
+.has-children > .dropdown-item:hover {
+  background: #fff0f3;
+  color: #e9718b;
+}
+
+/* === Child arrow (chevron) === */
+.child-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  transition: transform 180ms ease, opacity 180ms ease;
+  opacity: 0.95;
+}
+
+/* Smooth rotate: closed (default) = chevron pointing down-ish (looks like '>') */
+/* On hover of the parent li we rotate it 180deg so it looks like '<' */
+.has-children:hover > .dropdown-item .child-arrow,
+.has-children:focus-within > .dropdown-item .child-arrow {
+  transform: rotate(180deg);
+}
+
+/* Provide a tiny hover scale for a friendly micro-interaction */
+.child-arrow svg {
+  transition: transform 180ms ease;
+  display: block;
+}
+
+/* Optional: subtle "pop" when hovering the item */
+.has-children:hover > .dropdown-item .child-arrow svg {
+  transform: scale(1.05);
+}
+
+/* === Smooth submenu reveal (slide + fade) ===
+   Using max-height + opacity for CSS-only animation.
+   This requires a sensible max-height that comfortably fits submenu content.
+   If you have very deep/large submenus, increase the 600px value.
+*/
+.submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 12px;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 240ms ease, opacity 200ms ease;
+}
+
+/* reveal on hover or focus-within (keyboard) */
+.has-children:hover > .submenu,
+.has-children:focus-within > .submenu {
+  max-height: 600px; /* large enough to show content */
+  opacity: 1;
+}
+
+/* submenu link style */
+.submenu .dropdown-item {
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* nested parent's caret still visible; keep the nested parent's color consistent */
+.submenu .has-children > .dropdown-item:hover {
+  color: #e9718b;
+}
+
+/* ensure top-level dropdown still shows on nav hover */
+.nav-item.dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+/* small responsive tweak: on small screens, submenus should be visible on click (we're not adding JS here),
+   but keep the menu readable — make .dropdown-menu position static on small widths */
+@media (max-width: 800px) {
+  .dropdown-menu {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    border: none;
+  }
+  .submenu {
+    padding-left: 8px;
+    max-height: none;
+    opacity: 1;
+  } /* show all stacked on mobile */
+}
+
+/* === Smooth text color + background transitions for dropdown items === */
+.dropdown-item {
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+/* Target the name span for consistent color handling */
+.dropdown-item .dropdown-text {
+  transition: color 180ms ease;
+}
+
+/* Parent items (with nested lists) default color — keep normal text color,
+   but we want them to switch to accent on hover/open. */
+.has-children > .dropdown-item {
+  color: #333; /* fallback/normal */
+}
+
+/* When hovering the parent li, or when it has focus inside, change color to accent */
+.has-children:hover > .dropdown-item,
+.has-children:focus-within > .dropdown-item {
+  color: #e9718b;
+  background: #fff0f3;
+}
+
+/* Also change the inner text color (keeps icon + text consistent) */
+.has-children:hover > .dropdown-item .dropdown-text,
+.has-children:focus-within > .dropdown-item .dropdown-text {
+  color: #e9718b;
+}
+
+/* === Chevron (child-arrow) behavior === */
+/* Default: right-facing '>' (SVG path). We'll rotate it 180deg when open to become '<' */
+.child-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  transition: transform 200ms ease, opacity 200ms ease;
+  opacity: 0.95;
+}
+
+/* Rotate chevron 180deg when the parent is hovered or focused (open state) */
+.has-children:hover > .dropdown-item .child-arrow,
+.has-children:focus-within > .dropdown-item .child-arrow {
+  transform: rotate(180deg);
+}
+
+/* Small pop/scale on hover for nicer micro-interaction */
+.child-arrow svg {
+  transition: transform 200ms ease;
+  display: block;
+}
+.has-children:hover > .dropdown-item .child-arrow svg,
+.has-children:focus-within > .dropdown-item .child-arrow svg {
+  transform: scale(1.06);
+}
+
+/* === Submenu reveal (keeps previous smooth slide/fade) === */
+.submenu {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 240ms ease, opacity 200ms ease;
+}
+
+/* show submenu on hover/focus-within */
+.has-children:hover > .submenu,
+.has-children:focus-within > .submenu {
+  max-height: 600px;
+  opacity: 1;
+}
+.has-children > .dropdown-item::after {
+  display: none;
+}
+
+/* Mobile tweak: show stacked submenus on small screens */
+@media (max-width: 800px) {
+  .submenu {
+    max-height: none;
+    opacity: 1;
+    padding-left: 8px;
+  }
+}
+
+/* ---------- Flyout wrapper (below top-level nav link) ---------- */
+/* wrapper is positioned absolute under the nav; ensure parent li is relative */
+.flyout-wrapper {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: none; /* controlled inline by JS open prop or via :hover fallback */
+  gap: 8px;
+  z-index: 1100;
+  align-items: flex-start;
+  padding: 6px; /* small gap around panels */
+}
+
+/* If you still want hover-driven behaviour as fallback */
+.nav-item.dropdown:hover > .flyout-wrapper {
+  display: flex;
+}
+
+/* LEFT PANEL styling (left list) */
+.left-panel {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  min-width: 220px;
+  max-width: 260px;
+  overflow: hidden;
+}
+.left-list {
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+}
+.left-item {
+}
+.left-item .dropdown-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  color: #333;
+  text-decoration: none;
+  transition: background 160ms ease, color 160ms ease;
+}
+.left-item .dropdown-item .child-arrow.small {
+  transform: rotate(0deg);
+  transition: transform 180ms ease;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+/* active (selected) left item looks highlighted */
+.left-item.active > .dropdown-item,
+.left-item:hover > .dropdown-item {
+  background: #fff0f3;
+  /* color: #e9718b; */
+}
+.left-item.active > .dropdown-item .child-arrow.small,
+.left-item:hover > .dropdown-item .child-arrow.small {
+  transform: rotate(90deg); /* small tilt to indicate open */
+}
+
+/* RIGHT FLYOUT PANEL styling */
+.flyout-panel {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  width: 300px; /* desired flyout width */
+  max-height: 360px; /* control maximum height */
+  overflow-y: auto; /* scroll if overflow */
+  overflow-x: hidden;
+  border-radius: 4px;
+  /* entrance animation */
+  transform-origin: left top;
+  transform: translateY(4px) scale(0.99);
+  opacity: 0;
+  transition: transform 180ms ease, opacity 180ms ease;
+}
+
+/* when wrapper is visible, show flyout smoothly */
+.flyout-wrapper[style*="display: flex"] .flyout-panel,
+.nav-item.dropdown:hover > .flyout-wrapper .flyout-panel {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+/* inner padding for flyout content */
+.flyout-inner {
+  padding: 12px 14px;
+}
+
+/* each heading block inside flyout */
+.flyout-group {
+  margin-bottom: 12px;
+}
+.flyout-heading {
+  display: inline-block;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+.flyout-items {
+  list-style: none;
+  margin: 6px 0 0 0;
+  padding: 0;
+}
+.flyout-items li {
+  margin-bottom: 8px;
+}
+.flyout-items .dropdown-item {
+  padding: 6px 0;
+  color: #444;
+  display: block;
+  text-decoration: none;
+}
+.flyout-items .dropdown-item:hover {
+  /* color: #e9718b; */
+  text-decoration: underline;
+}
+
+/* fallback message styling */
+.flyout-empty {
+  padding: 12px;
+  color: #666;
+}
+
+/* Scrollbar styling (optional, subtle) */
+.flyout-panel::-webkit-scrollbar {
+  width: 8px;
+}
+.flyout-panel::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+}
+.flyout-panel::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Responsive: on small screens, stack panels */
+@media (max-width: 800px) {
+  .flyout-wrapper {
+    position: static;
+    display: block;
+    padding: 0;
+  }
+  .left-panel,
+  .flyout-panel {
+    width: 100%;
+    max-height: none;
+    box-shadow: none;
+    border: none;
+  }
+  .flyout-panel {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* ----------------------
+   Flyout & left panel
+   ---------------------- */
+
+/* remove last separator for visual neatness */
+.left-list li:last-child > .dropdown-item {
+  border-bottom: none;
+}
+
+/* only items that actually have children get accent color on hover/active */
+.left-item.has-sub > .dropdown-item {
+  color: #333; /* default */
+  transition: color 160ms ease, background 160ms ease;
+}
+.left-item.has-sub:hover > .dropdown-item,
+.left-item.has-sub.active > .dropdown-item {
+  background: #fff0f3;
+  color: #e9718b;
+}
+
+/* items without children remain normal and do NOT get accent color */
+.left-item:not(.has-sub) > .dropdown-item {
+  color: #333; /* no accent on hover */
+}
+.left-item:not(.has-sub):hover > .dropdown-item {
+  /* Slight hover effect but no accent color */
+  background: #fafafa;
+  color: #333;
+}
+
+/* small child arrow for left items that have submenus */
+.child-arrow.small {
+  margin-left: 8px;
+  transition: transform 180ms ease, opacity 180ms ease;
+  opacity: 0.8;
+  transform: rotate(0deg);
+}
+
+/* tilt the small arrow a bit for active / hover has-sub */
+.left-item.has-sub:hover > .dropdown-item .child-arrow.small,
+.left-item.has-sub.active > .dropdown-item .child-arrow.small {
+  transform: rotate(90deg);
+}
+
+/* ---------- Flyout panel separators & scroll ---------- */
+.flyout-panel {
+  width: 300px;
+  max-height: 360px; /* control max height */
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 4px;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transform-origin: left top;
+  transform: translateY(0);
+  opacity: 1;
+  transition: transform 160ms ease, opacity 160ms ease;
+}
+
+/* underline separator for each flyout group block
+   and underline for each flyout item */
+.flyout-group {
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.flyout-group:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* flyout item separators */
+.flyout-items li {
+  border-bottom: 1px solid #f2f2f2;
+  padding: 6px 0;
+}
+.flyout-items li.last {
+  border-bottom: none;
+}
+
+/* flyout link hover style */
+.flyout-items .dropdown-item {
+  color: #444;
+  text-decoration: none;
+}
+.flyout-items .dropdown-item:hover {
+  color: #e9718b;
+  text-decoration: underline;
+}
+
+/* fallback: ensure wrapper is hidden by default and shown only when open (TopNavDropDown controls inline display) */
+.flyout-wrapper {
+  display: none;
+  gap: 8px;
+}
+.nav-item.dropdown:hover > .flyout-wrapper {
+  display: flex;
+} /* hover fallback */
+
+/* general small responsive tweak */
+@media (max-width: 800px) {
+  .flyout-panel {
+    max-height: none;
+    overflow: visible;
+    width: 100%;
+    border: none;
+    box-shadow: none;
+  }
+  .left-item > .dropdown-item {
+    border-bottom: 1px solid #eee;
+  }
+  .flyout-group {
+    border-bottom: none;
+  }
+}
+
+/* Navbar.css (add these at the end) */
+.nav-icon-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.icon-badge {
+  position: absolute;
+  top: 6px; /* tweak to position exactly */
+  right: 8px; /* tweak to position exactly */
+  background: #e9718b; /* pink color */
+  color: #fff;
+  border-radius: 999px;
+  padding: 2px 6px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1;
+  min-width: 18px;
+  text-align: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}

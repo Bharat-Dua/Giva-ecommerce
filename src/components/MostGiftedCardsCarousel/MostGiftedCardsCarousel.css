@@ -1,0 +1,91 @@
+.overflow-x-auto {
+  scroll-snap-type: x mandatory;
+}
+
+.card {
+  scroll-snap-align: start;
+}
+
+.overflow-x-auto::-webkit-scrollbar {
+  display: none;
+}
+.product-rating-badge {
+  bottom: 0;
+  left: 0;
+  background: #f2f2f2;
+  border-radius: 0 1vw 0 0;
+  padding: 2px 10px;
+  font-size: 1rem;
+  color: #25282b;
+}
+
+.star {
+  color: #f2b01e; /* Gold star */
+  margin-left: 4px;
+}
+
+.heart {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  width: 36px;
+  height: 36px;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent; 
+  border: none;
+  outline: none;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); /* optional */
+  border-radius: 50%;
+}
+
+.heart-no-fill svg {
+  height: 100%;
+  width: auto;
+}
+.cost-cardbody {
+  width: 100%;
+  line-height: 1.5;
+  margin-top: 0.7rem;
+}
+.currentPrice {
+  display: inline-block;
+  width: 100%;
+  font-size: 1.2rem;
+  color: #121212;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+.oldPrice {
+  font-size: 1rem;
+  letter-spacing: 0.1rem;
+  color: #7d7d7d;
+}
+
+.productName-container {
+  max-width: 100%;
+}
+
+.productName-container a {
+  font-size: 1.1rem;
+  text-decoration: none;
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.productName-container a:hover {
+  text-decoration: underline;
+}
+
+.addToCartBtn-container button {
+  background: linear-gradient(92.32deg, #ffb9c7 12.41%, #ffe5ea 99.21%);
+  color: #000;
+  font-size: 1.25vw;
+  --border-offset: 0;
+}

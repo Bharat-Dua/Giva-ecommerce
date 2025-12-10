@@ -1,0 +1,110 @@
+:root {
+  --bs-pink-primary: #e9718b;
+  --bs-pink-hover: #d06277;
+  --bs-pink-light: #fbebf0;
+  --bs-success-alt: #10b981;
+}
+
+/* Primary color overrides */
+.btn-primary,
+.bg-primary {
+  background-color: var(--bs-pink-primary) !important;
+  border-color: var(--bs-pink-primary) !important;
+}
+.btn-primary:hover {
+  background-color: var(--bs-pink-hover) !important;
+  border-color: var(--bs-pink-hover) !important;
+}
+.text-primary {
+  color: var(--bs-pink-primary) !important;
+}
+.border-primary {
+  border-color: var(--bs-pink-primary) !important;
+}
+
+/* Stepper styles */
+.step-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  gap: 0.5rem;
+}
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 0;
+  min-width: 0;
+}
+.step-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+.step-connector {
+  height: 4px;
+  flex: 1 1 auto;
+  margin: 0 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.25s ease;
+}
+.step-icon.completed {
+  background-color: var(--bs-pink-primary);
+  color: #fff;
+}
+.step-icon.active {
+  border: 2px solid var(--bs-pink-primary);
+  background-color: var(--bs-pink-light);
+  color: var(--bs-pink-primary);
+}
+.step-connector.completed {
+  background-color: var(--bs-pink-primary);
+}
+
+/* Buttons, success alt */
+.btn-success-alt {
+  background-color: var(--bs-success-alt) !important;
+  border-color: var(--bs-success-alt) !important;
+}
+.btn-success-alt:hover {
+  background-color: #0c9c6f !important;
+}
+
+/* Sticky summary */
+.order-summary-sticky {
+  position: sticky;
+  top: 1.5rem;
+}
+
+/* Misc */
+.card-step {
+  border-radius: 0.9rem;
+}
+.border-dashed {
+  border-style: dashed !important;
+}
+
+.form-floating > label {
+  color: var(--bs-secondary);
+}
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label,
+.form-floating > .form-select ~ label {
+  color: var(--bs-pink-primary);
+}
+
+/* Small responsive tweaks */
+@media (max-width: 576px) {
+  .step-container {
+    gap: 0.25rem;
+  }
+  .step-connector {
+    display: none;
+  }
+}

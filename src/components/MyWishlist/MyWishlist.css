@@ -1,0 +1,14 @@
+.tab-btn {
+  border: none;
+  background: none;
+  color: black;
+  font-size: 25px;
+}
+
+.tab-btn.active {
+  color: #e9718b;
+  text-decoration: underline;
+  text-underline-offset: 12px;
+  text-decoration-thickness: 3px;
+  text-decoration-color: #e9718b;
+}

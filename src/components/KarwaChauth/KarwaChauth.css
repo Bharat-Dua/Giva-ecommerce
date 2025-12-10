@@ -1,0 +1,15 @@
+.cell {
+  flex: 1;
+  max-width: 100%;
+  position: relative;
+}
+.karwaChauth_couple-image {
+  flex-grow: 1968;
+}
+
+.KarwaChauth_womenImage {
+  flex-grow: 754;
+}
+.KarwaChauth_menImage {
+  flex-grow: 776;
+}

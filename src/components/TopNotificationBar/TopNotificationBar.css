@@ -1,0 +1,30 @@
+.top-notification-bar {
+  background-color: #fb7f88;
+}
+
+.notification-link {
+  font-weight: 500;
+  color: white;
+  text-decoration: none;
+}
+
+.notification-link:hover {
+  text-decoration: underline;
+}
+
+/* ------------------------------------------------------------- */
+
+/* Default padding for all devices (Mobile-First) */
+.top-notification-bar {
+  /* ... other styles ... */
+  padding-top: 0.5rem; /* Equivalent to Bootstrap's py-1 */
+  padding-bottom: 0.5rem;
+}
+
+/* Custom adjustment only for large screens (e.g., make padding bigger) */
+@media (min-width: 992px) {
+  .top-notification-bar {
+    padding-top: 1rem; /* Bigger padding on desktop */
+    padding-bottom: 1rem;
+  }
+}

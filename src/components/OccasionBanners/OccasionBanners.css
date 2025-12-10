@@ -1,0 +1,19 @@
+.occasion-banner-container {
+  justify-content: center;
+  /* flex-wrap: wrap; */
+  padding: 2rem 0;
+}
+
+.banner-item {
+  flex: 0 0 auto;
+  max-width: 580px;
+  width: 100%;
+}
+
+.banner-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  object-fit: cover;
+}

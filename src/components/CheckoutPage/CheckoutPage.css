@@ -1,0 +1,118 @@
+/* CheckoutPage.css */
+
+/* small container tweak */
+.checkout-page {
+  max-width: 1200px;
+}
+
+/* order summary card sticky behaviour */
+.order-summary-card {
+  position: sticky;
+  top: 20px; /* stays visible when scrolling */
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(18, 24, 28, 0.06);
+  border: 1px solid #f0f0f0;
+}
+
+/* item in the summary */
+.summary-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #fbfbfb;
+  align-items: flex-start;
+}
+
+/* thumbnail */
+.summary-thumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+/* product name and small details */
+.summary-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.1;
+}
+
+.summary-qty {
+  font-size: 0.85rem;
+}
+
+/* line total */
+.summary-line-total {
+  font-weight: 600;
+  min-width: 64px;
+  text-align: right;
+}
+
+/* Smaller screens: remove sticky so it flows naturally */
+@media (max-width: 991.98px) {
+  .order-summary-card {
+    position: static;
+    margin-top: 12px;
+  }
+}
+/* Ensure consistent box sizing */
+.form-floating-wrapper .form-control {
+  box-sizing: border-box;
+  padding: 14px 12px 8px 12px; /* comfortable vertical padding */
+  min-height: 46px; /* equal visual height for inputs */
+  line-height: 1.2;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  border-radius: 6px;
+}
+
+/* Make textarea taller but visually consistent with two rows */
+.form-floating-wrapper textarea.form-control {
+  min-height: 96px; /* adjust as needed (approx = 2 * input height + gap) */
+  padding-top: 14px;
+  padding-bottom: 12px;
+  resize: none; /* no resize handle */
+}
+
+/* label base */
+.form-floating-wrapper label {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  font-weight: 500;
+  color: #6c757d;
+  font-size: 0.95rem;
+  pointer-events: none;
+  transition: transform 0.12s ease, top 0.12s ease, font-size 0.12s ease,
+    color 0.12s ease;
+  transform-origin: left top;
+  background: transparent;
+  padding: 0 4px;
+}
+
+/* float label when focused or has value */
+.form-floating-wrapper .form-control:focus + label,
+.form-floating-wrapper .form-control:not(:placeholder-shown) + label {
+  top: 6px;
+  font-size: 0.78rem;
+  color: #e9718b;
+  transform: translateY(-2px);
+}
+
+/* invalid label color */
+.form-floating-wrapper.has-error label,
+.form-floating-wrapper .form-control.is-invalid + label {
+  color: #dc3545;
+}
+
+/* invalid feedback spacing */
+.form-floating-wrapper .invalid-feedback {
+  display: block;
+  margin-top: 6px;
+}
+
+/* responsive: when columns stack on small screens we want textarea to be comfortably tall */
+@media (max-width: 767.98px) {
+  .form-floating-wrapper textarea.form-control {
+    min-height: 96px; /* keep same visual on mobile */
+  }
+}

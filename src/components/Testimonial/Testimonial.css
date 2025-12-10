@@ -1,0 +1,20 @@
+.testimonial-card {
+  background-color: #FFE6AE; 
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+.testimonial-img {
+  width: 17%;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  bottom: -1.9rem;
+  left: 50%;
+  transform: translateX(-50%);
+}

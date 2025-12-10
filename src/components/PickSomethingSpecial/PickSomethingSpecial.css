@@ -1,0 +1,22 @@
+/* Main container */
+.pickSomethingSpecialContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* gap: 1rem; */
+  /* padding: 20px 0; */
+}
+
+/* Each image wrapper */
+.pickSomethingSpecialItem {
+  width: 186px;       /* control width here */
+  flex: 0 0 auto;     /* don't shrink */
+}
+
+/* Image takes full width of its parent */
+.pickSomethingSpecialImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
