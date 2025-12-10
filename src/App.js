@@ -19,6 +19,7 @@ import { ToastContainer } from "react-toastify";
 import { CartProvider } from "./context/CartContext";
 import { WishlistProvider } from "./context/WishListContext";
 import Checkout from "./pages/Checkout";
+import AllProducts from "./components/AllProducts/AllProducts";
 function App() {
   return (
     <WishlistProvider>
@@ -27,11 +28,12 @@ function App() {
           <ToastContainer />
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/store" element={<Store />} />
+            <Route path="/store" element={<AllProducts />} />
             <Route path="/account" element={<Account />} />
             <Route path="/wishlist" element={<Wishlist />} />
             <Route path="/cart" element={<Cart />} /> {/* dynamic route */}
             <Route path="/products" element={<CategoryProductsPage />} />
+            <Route path="/allProducts" element={<AllProducts />} />
             {/* dynamic product */}
             <Route
               path="/productDetails/:productID"

@@ -43,13 +43,13 @@ function WishlistItemCard({ item }) {
         {/* buttons : remove and move to cart */}
         <div className="d-flex gap-2 mt-auto">
           <button
-            className="btn btn-outline-secondary w-50"
+            className="btn btn-outline-secondary"
             onClick={() => removeFromWishlist(item.id)}
           >
             Remove
           </button>
           <button
-            className="btn w-50"
+            className="btn"
             onClick={handleMoveToCart}
             style={{ background: "#e9718b", color: "#fff" }}
           >
