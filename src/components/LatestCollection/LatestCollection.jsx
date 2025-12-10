@@ -1,5 +1,5 @@
 import React from "react";
-import Slider from "react-slick";
+// import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "./LastestCollection.css";
@@ -208,7 +208,7 @@ function LatestCollection() {
             <div className="main-image">
               <img
                 src={card.images[0]}
-                alt={`Main image for card ${card.id}`}
+                alt={`${card.id}`}
                 loading="lazy"
               />
             </div>
@@ -219,7 +219,7 @@ function LatestCollection() {
                 <div key={index} className="sub-image w-25">
                   <img
                     src={img}
-                    alt={`Sub image ${index + 1} for card ${card.id}`}
+                    alt={`Sub  ${index + 1} for card ${card.id}`}
                     loading="lazy"
                   />
                 </div>

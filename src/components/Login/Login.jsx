@@ -227,18 +227,18 @@ function Login() {
         </div>
 
         {/* Links */}
-        <a href="#" className="trouble-login d-block mb-2">
+        <a href="/" className="trouble-login d-block mb-2">
           Having trouble logging in.
         </a>
 
         <p className="policy-text small text-muted ">
           I accept that I have read & understood
           <br />
-          <a href="#" className="policy-link">
+          <a href="/" className="policy-link">
             Privacy Policy
           </a>{" "}
           and{" "}
-          <a href="#" className="policy-link">
+          <a href="/.vscode/" className="policy-link">
             T&Cs
           </a>
           .

@@ -163,7 +163,7 @@ function FooterRelatedSearches() {
           </h6>
           {categoryData.relatedData.map((relData, index) => (
             <span key={relData}>
-              <a href="#" className="ps-1">
+              <a href="/" className="ps-1">
                 {relData}
               </a>
               {index !== categoryData.relatedData.length - 1 && " |"}

@@ -142,7 +142,7 @@ function MostGiftedCardsCarousel() {
         style={{ maxWidth: "96%", margin: "auto" }}
       >
         <div className="d-flex p-2 overflow-x-auto gap-3">
-          {mostlyLikedcardsData.map((item, index) => (
+          {productData.map((item, index) => (
             <div
               key={item.ProductID || index}
               className="card"
@@ -218,7 +218,7 @@ function MostGiftedCardsCarousel() {
                 <div className="productName-container">
                   <a
                     className="productName text-secondary w-100 description"
-                    href="#"
+                    href="/"
                   >
                     {item.ProductName}
                   </a>
