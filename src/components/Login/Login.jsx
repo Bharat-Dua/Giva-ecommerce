@@ -25,17 +25,17 @@ function Login() {
 
       const { access_token } = response.data;
       console.log("accesstoken", access_token);
-      console.log(response);
-      console.log(response.data);
+      // console.log(response);
+      // console.log(response.data);
       localStorage.setItem("token", access_token);
     } catch (error) {
-      console.error(error);
+      // console.error(error);
       setError("login failed");
     } finally {
       setLoading(false);
     }
     // replace with real submit logic
-    console.log("Submit:", { userName, email, password });
+    // console.log("Submit:", { userName, email, password });
   };
 
   return (
@@ -48,8 +48,17 @@ function Login() {
         </p>
 
         <form onSubmit={handleSubmit} className="login-form">
+          {/* Accessible user input */}
+          {error && (
+            <div
+              role="alert"
+              aria-live="assertive"
+              className="error-message mb-3"
+            >
+              {error}
+            </div>
+          )}
           {/* Name Input */}
-          {/* Email Input */}
           <div className="login-input-wrapper mb-3">
             <input
               type="text"
@@ -62,6 +71,7 @@ function Login() {
               required
             />
           </div>
+          {/* Email Input */}
           <div className="login-input-wrapper mb-3">
             <input
               type="email"
