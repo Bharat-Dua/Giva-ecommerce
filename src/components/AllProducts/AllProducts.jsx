@@ -57,7 +57,7 @@ function AllProducts() {
   const navigate = useNavigate();
   const { addToCart, isItemInCart } = useCart();
   const [allProducts, setAllProducts] = useState([]);
-  const [visibleProducts, setVisibleProducts] = useState([]);
+  // const [visibleProducts, setVisibleProducts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
@@ -94,7 +94,7 @@ function AllProducts() {
           sorted.sort((a, b) => (b.title || "").localeCompare(a.title || ""));
         }
 
-        setVisibleProducts(sorted);
+        setAllProducts(sorted);
         setCurrentPage(1);
       } catch (err) {
         console.error("Failed fetching products", err);
@@ -107,7 +107,7 @@ function AllProducts() {
     loadProducts();
   }, [sort]); // 🔥 Only re-runs when the sort order changes
 
-  const totalItems = visibleProducts.length;
+  const totalItems = allProducts.length;
   const totalPages = Math.max(1, Math.ceil(totalItems / itemsPerPage));
 
   useEffect(() => {
@@ -118,7 +118,7 @@ function AllProducts() {
 
   const startIndex = (currentPage - 1) * itemsPerPage;
   const endIndex = startIndex + itemsPerPage;
-  const currentItemsToShow = visibleProducts.slice(startIndex, endIndex);
+  const currentItemsToShow = allProducts.slice(startIndex, endIndex);
 
   // add to cart handler
   function handleAddToCart(product) {
@@ -169,7 +169,7 @@ function AllProducts() {
   // ---------------------------------------------------
   // EMPTY
   // ---------------------------------------------------
-  if (!visibleProducts.length)
+  if (!allProducts.length)
     return (
       <>
         <Header />
